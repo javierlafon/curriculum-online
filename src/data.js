@@ -4,22 +4,21 @@
 export const personalInfo = {
   name: "Javier Lafon",
   title: "Desarrollador Web Junior",
-  tagline: "Apasionado por crear experiencias web modernas y funcionales",
+  tagline: "Apasionado por la tecnología y el aprendizaje continuo",
   email: "jlafon.work@gmail.com",
-  phone: "+54 11 1234-5678",
+  phone: "+54 9 3804-540042",
   location: "La Rioja - Capital, Argentina",
-  website: "www.juanperez.dev",
+  website: "www.",
 
   // URLs de redes sociales
   social: {
-    linkedin: "https://linkedin.com/in/juanperez",
-    github: "https://github.com/juanperez",
-    twitter: "https://twitter.com/juanperez",
+    github: "https://github.com/javierlafon",
+    twitter: "https://x.com/",
     // Agrega o elimina redes según necesites
   },
 
   // URL de tu CV en PDF (opcional - deja vacío si no tienes)
-  cvPdfUrl: "/cv-juan-perez.pdf",
+  cvPdfUrl: "/javi.pdf"
 };
 
 export const about = {
@@ -32,7 +31,8 @@ export const about = {
   contribuir con mi entusiasmo y seguir creciendo como desarrollador.`,
 
   highlights: [
-    "Fuerte base en HTML, CSS, JavaScript y React",
+    "Fuerte base en HTML, CSS, JavaScript, Atro y React",
+    "Diseño y desarrollo ecommerce en Tienda nube",
     "Aprendizaje rápido y adaptabilidad",
     "Experiencia con Git y metodologías ágiles",
     "Proyectos personales que demuestran iniciativa",
@@ -42,16 +42,28 @@ export const about = {
 export const experience = [
   {
     id: 1,
-    title: "Desarrollador Frontend (Freelance)",
+    title: "Diseño y desarrollo Ecommerce en Tienda nube (Freelance)",
     company: "Proyectos Personales",
     location: "Remoto",
     period: "2023 - Presente",
     description:
-      "Desarrollo de sitios web y aplicaciones para clientes pequeños y proyectos propios, enfocándome en crear interfaces limpias y funcionales.",
-    technologies: ["React", "JavaScript", "Tailwind CSS", "Git", "Vite"],
+      "Desarrollo y diseño de tiendas online en Tienda Nube, integrando medios de envío, SEO y métodos de pago para crear eCommerce funcionales y optimizados.",
+    technologies: ["Tienda Nube", "HTML", "CSS", "JavaScript", "SEO", "Integraciones API"],
   },
+
   {
     id: 2,
+    title: "Desarrollador Frontend (Freelance)",
+    company: "Proyectos Personales",
+    location: "Remoto",
+    period: "2024 - Presente",
+    description:
+      "Desarrollo de sitios web sencillos, landing pages y aplicaciones básicas para clientes y proyectos propios, priorizando interfaces claras, funcionales y buenas prácticas de desarrollo.",
+    technologies: ["React", "JavaScript", "Tailwind CSS", "Git", "Vite", "Astro", "HTML", "CSS"],
+  },
+
+  {
+    id: 3,
     title: "Estudiante de Desarrollo Web",
     company: "Bootcamp Online / Autoaprendizaje",
     location: "Online",
@@ -72,13 +84,17 @@ export const experience = [
 export const education = [
   {
     id: 1,
-    degree: "Bootcamp Full Stack Web Development",
-    institution: "Coding Academy / Platzi / freeCodeCamp",
+    degree: "Tec. Analista en Sistemas de Información Médica",
+    institution: "Instituto Universitario de Ciencias de la Salud Fundación H. A. Barceló",
     location: "Online",
-    period: "2022 - 2023",
+    period: "2020 - 2022",
     description:
-      "Programa intensivo enfocado en tecnologías web modernas, desarrollo frontend y backend, y mejores prácticas de programación.",
+      "Formación técnica en informática aplicada a la salud orientada al análisis, implementación y gestión de sistemas de información médica, incluyendo historias clínicas digitales.",
   },
+
+  
+  
+  
   {
     id: 2,
     degree: "Certificaciones y Cursos Online",
@@ -88,19 +104,30 @@ export const education = [
     description:
       "Aprendizaje continuo a través de múltiples plataformas: JavaScript avanzado, React, Git, algoritmos y estructuras de datos.",
   },
+
+  {
+    id: 3,
+    degree: "Data Analyst",
+    institution: "Digital House",
+    location: "Online",
+    period: "2025 - Presente",
+    description:
+      "Carrera de Data Analyst en Digital House, enfocada en recolectar, limpiar, analizar, interpretar y visualizar datos utilizando herramientas como Python, SQL, Excel, Power BI.",
+  },
+
 ];
 
 export const projects = [
   {
     id: 1,
-    title: "Portfolio Personal",
+    title: "Generador de contraseñas",
     description:
-      "Mi primer portfolio web construido desde cero, donde muestro mis proyectos y habilidades. Diseño responsive y moderno implementado con React y Tailwind CSS.",
+      "Generador de contraseñas creado para aplicar algunos conocimientos y porque estaba cansado de utilizar generadores que estaban llenos de publicidad.",
     image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "https://images.unsplash.com/photo-1508780709619-79562169bc64?w=800&q=80",
     technologies: ["React", "Tailwind CSS", "Vite", "JavaScript"],
-    liveUrl: "https://ejemplo-portfolio.com",
-    githubUrl: "https://github.com/usuario/portfolio",
+    liveUrl: "https://password-randomm.netlify.app/",
+    githubUrl: "",
     highlights: [
       "Diseño 100% responsive",
       "Animaciones suaves con CSS",
@@ -109,36 +136,22 @@ export const projects = [
   },
   {
     id: 2,
-    title: "To-Do App",
+    title: "Generador de QR",
     description:
-      "Aplicación de lista de tareas con funcionalidades CRUD completas. Permite agregar, editar, eliminar y marcar tareas como completadas, con persistencia en localStorage.",
+      "Aplicación de generación de códigos QR para descargar y utilizar.",
     image:
       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80",
-    technologies: ["React", "CSS Modules", "LocalStorage", "React Hooks"],
-    liveUrl: "https://ejemplo-todo.com",
-    githubUrl: "https://github.com/usuario/todo-app",
+    technologies: ["Html", "CSS", "JavaScript"],
+    liveUrl: "https://queeregenerator.netlify.app/",
+    githubUrl: "https://github.com/javierlafon/qrGenerator",
     highlights: [
-      "Gestión de estado con hooks",
-      "Persistencia de datos local",
-      "Interfaz intuitiva y limpia",
+      "HTML puro",
+      "Vanilla JavaScript",
+      "Css moderno y responsive",
+
     ],
   },
-  {
-    id: 3,
-    title: "Clon de Landing Page",
-    description:
-      "Recreación pixel-perfect de una landing page moderna como práctica de maquetación. Enfoque en responsive design y buenas prácticas de HTML/CSS.",
-    image:
-      "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
-    liveUrl: "https://ejemplo-landing.com",
-    githubUrl: "https://github.com/usuario/landing-clone",
-    highlights: [
-      "Maquetación semántica",
-      "CSS Grid y Flexbox",
-      "Optimizada para performance",
-    ],
-  },
+  
 ];
 
 // Información adicional (puedes agregar más secciones según necesites)

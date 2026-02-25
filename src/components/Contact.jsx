@@ -10,12 +10,7 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { 
-      icon: Linkedin, 
-      name: 'LinkedIn', 
-      url: personalInfo.social.linkedin,
-      color: 'hover:bg-blue-600' 
-    },
+   
     { 
       icon: Github, 
       name: 'GitHub', 

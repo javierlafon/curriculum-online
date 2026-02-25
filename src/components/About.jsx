@@ -32,7 +32,7 @@ const About = () => {
             <div className="relative mx-auto max-w-sm animate-slide-in">
               <div className="relative h-80 rounded-2xl overflow-hidden shadow-2xl">
                 <img 
-                  src="/perfil.jpg"
+                  src="/Perfil.jpeg"
                   alt="Foto de perfil"
                   className="w-full h-full object-cover"
                 />
